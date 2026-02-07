@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
-    <groupId>com.oracle.mcp.openapi</groupId>
+    <groupId>com.ark.mcp.openapi</groupId>
     <artifactId>openapi-mcp-server</artifactId>
     <name>Open API MCP Server</name>
     <description>
@@ -16,13 +16,8 @@
     <developers>
         <developer>
             <name>Joby Mathews</name>
-            <email>joby.mathews@oracle.com</email>
-            <organization>Oracle</organization>
-            <organizationUrl>https://www.oracle.com</organizationUrl>
+            <email>jobyywilson@gmail.com</email>
             <url>https://github.com/jobyywilson</url>
-            <roles>
-                <role>Developer</role>
-            </roles>
         </developer>
     </developers>
 
